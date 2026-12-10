@@ -14,7 +14,6 @@ disableKinds = ["taxonomy", "term", "rss"]
   phone = "+880 1985-064618"
   email = "shrikantapaul571@gmail.com"
   cvFile = "/files/Shrikanta_Paul_CV.pdf"
-  interests = ["Machine Learning", "Deep Learning", "Natural Language Processing", "Computer Vision", "Explainable AI (XAI)", "Quantum Machine Learning"]
   description = "Shrikanta Paul, AI Engineer. LLMs, RAG and AI agents that are transparent, reliable and privacy-conscious, plus data science and visualization."
 
   [params.social]

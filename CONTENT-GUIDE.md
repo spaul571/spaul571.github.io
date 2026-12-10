@@ -15,7 +15,7 @@ Every section reads from a YAML file in `data/`:
 | Awards | `data/achievements.yaml` |
 | Design gallery links | `data/designs.yaml` |
 | Biography (About Me text) | `content/_index.md` |
-| Name, role, research interests, social links | `hugo.toml` (the `[params]` block) |
+| Name, role, social links | `hugo.toml` (the `[params]` block) |
 | Profile photo | replace `static/img/profile.png` |
 | CV PDF | replace `static/files/Shrikanta_Paul_CV.pdf` |
 | CV preview images | replace `static/img/resume-page-1.png`, `resume-page-2.png` and `resume-page-3.png`, one per CV page (click any page on the site to read it full size). Make them from the PDF with `pdftoppm -png -scale-to-x 1158 -scale-to-y 1638 static/files/Shrikanta_Paul_CV.pdf static/img/resume-page`. If the CV gains or loses a page, add or remove its `<img>` line in the CV section of `layouts/home.html` |
@@ -84,13 +84,20 @@ Copy, paste, fill in. Indentation matters in YAML — keep it exactly as shown (
 
 ```yaml
 - name: Project Name
-  tag: Short • Category • Labels
+  subtitle: What it is in a few words
+  image: img/projects/project-name.webp
+  tag: Python • PyTorch • Streamlit
   description: One or two sentences about what it is and does.
-  link: https://example.com/
-  linkLabel: Live Demo
+  link: https://github.com/spaul571/project-name
+  linkLabel: Source
+  demo: https://spaul571.github.io/project-name/
 ```
 
-`linkLabel` is the button text — use `Live Demo`, `Source`, `Paper`, etc.
+- `link` is where the card goes when clicked. `linkLabel` is its button text: `Source` shows a GitHub icon, anything else (`Live Demo`, `Paper`, …) an arrow.
+- `tag` lists the tools; each item between `•` becomes a small chip on the card.
+- `subtitle`, `image` and `demo` are optional. `demo` adds a second "Live demo" button.
+- `image` is the picture at the top of the card. Put it in `static/img/projects/`, 1200 × 750 pixels (16:10) so nothing gets cropped. A screenshot of the app works well.
+- The older projects sit at the bottom of the file behind `#`, so they are not shown. Remove the `# ` in front of an entry's lines to bring it back.
 
 ### Award (`data/achievements.yaml`)
 
@@ -124,14 +131,6 @@ python -c "from PIL import Image; im = Image.open('static/img/certificate-name.j
 Drop the `.transpose(...)` part if the image is already the right way up. Use `ROTATE_90` instead if it turns the wrong way.
 
 `link` and `linkLabel` add a visible "View certificate" button next to the award that opens a file — drop the PDF into `static/files/` and point `link` at it (path relative to `static/`). Leave both out if the hover preview is enough.
-
-### Research Interest (`hugo.toml`)
-
-Find the `interests` line and add to the list:
-
-```toml
-interests = ["Machine Learning", "Deep Learning", "Natural Language Processing", "Computer Vision", "Explainable AI (XAI)"]
-```
 
 ### Biography (`content/_index.md`)
 

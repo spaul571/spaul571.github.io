@@ -4,7 +4,7 @@
 <section class="section profile" id="about">
   <div class="profile-grid">
     <div class="profile-photo">
-      <img src="{{ "img/profile.png" | relURL }}" alt="{{ site.Params.name }}" />
+      <img src="{{ "img/profile.png" | relURL }}" alt="{{ site.Params.name }}" width="600" height="600" />
     </div>
     <div class="profile-head">
       <h1>{{ site.Params.name }}</h1>
@@ -19,15 +19,6 @@
 
   <div class="bio">
     {{ .Content }}
-  </div>
-
-  <div class="interests-block">
-    <h3 class="minihead"><i class="fas fa-flask"></i> Research Interests</h3>
-    <ul class="interests">
-      {{ range site.Params.interests }}
-      <li>{{ . }}</li>
-      {{ end }}
-    </ul>
   </div>
 </section>
 
@@ -167,13 +158,20 @@
 <section class="section" id="projects">
   <h2 class="section-title">Projects</h2>
   <div class="proj-grid">
-    {{ range hugo.Data.projects }}
-    <div class="proj">
-      <span class="proj-tag">{{ .tag }}</span>
-      <h3>{{ .name }}</h3>
-      <p>{{ .description }}</p>
-      <a href="{{ .link }}" target="_blank" rel="noopener" class="proj-link"><i class="fas fa-arrow-up-right-from-square"></i> {{ .linkLabel }}</a>
-    </div>
+    {{ range $p := hugo.Data.projects }}
+    <article class="proj">
+      {{ with $p.image }}<div class="proj-thumb"><img src="{{ . | relURL }}" alt="" width="1200" height="750" loading="lazy" decoding="async" /></div>{{ end }}
+      <div class="proj-body">
+        <h3 class="proj-title">{{ $p.name }}</h3>
+        {{ with $p.subtitle }}<p class="proj-sub">{{ . }}</p>{{ end }}
+        <p class="proj-desc">{{ $p.description }}</p>
+        {{ with $p.tag }}<ul class="proj-tags">{{ range split . " • " }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
+        <div class="proj-actions">
+          <a href="{{ $p.link }}" target="_blank" rel="noopener" class="proj-link" aria-label="{{ $p.name }}: {{ $p.linkLabel }}"><i class="{{ if eq $p.linkLabel "Source" }}fab fa-github{{ else }}fas fa-arrow-up-right-from-square{{ end }}" aria-hidden="true"></i> {{ $p.linkLabel }}</a>
+          {{ with $p.demo }}<a href="{{ . }}" target="_blank" rel="noopener" class="proj-demo" aria-label="{{ $p.name }}: Live demo"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Live demo</a>{{ end }}
+        </div>
+      </div>
+    </article>
     {{ end }}
   </div>
 
@@ -215,25 +213,34 @@
   </div>
 </section>
 
-<div class="cert-lightbox" id="certLightbox" aria-hidden="true"><img src="" alt="" /></div>
+<div class="cert-lightbox" id="certLightbox" role="dialog" aria-modal="true" aria-label="Full-size image" aria-hidden="true">
+  <button class="lightbox-close" type="button" aria-label="Close"><i class="fas fa-xmark" aria-hidden="true"></i></button>
+  <img src="" alt="" />
+</div>
 
 <script>
   (function () {
     const box = document.getElementById("certLightbox");
     const full = box.querySelector("img");
+    const closeBtn = box.querySelector(".lightbox-close");
+    let opener = null;
 
     function close() {
+      if (!box.classList.contains("open")) return;
       box.classList.remove("open");
       box.setAttribute("aria-hidden", "true");
       document.body.classList.remove("lightbox-open");
+      if (opener) opener.focus(); // back to the thumbnail that opened it
     }
 
     function open(src, alt) {
+      opener = document.activeElement;
       full.src = src;
       full.alt = alt;
       box.classList.add("open");
       box.setAttribute("aria-hidden", "false");
       document.body.classList.add("lightbox-open");
+      closeBtn.focus();
     }
 
     document.querySelectorAll(".js-zoom").forEach(el => {
@@ -268,11 +275,11 @@
     <div class="form-row">
       <div>
         <label for="name">Name</label>
-        <input type="text" id="name" name="name" required />
+        <input type="text" id="name" name="name" autocomplete="name" required />
       </div>
       <div>
         <label for="email">Email</label>
-        <input type="email" id="email" name="email" required />
+        <input type="email" id="email" name="email" autocomplete="email" required />
       </div>
     </div>
 

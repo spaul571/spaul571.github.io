@@ -1,77 +1,101 @@
-- name: Sky2Root, NASA Space Apps Challenge 2026 Global Nominee
+- name: Sky2Root
+  subtitle: NASA Space Apps Challenge 2026 Global Nominee
+  image: img/projects/sky2root.webp
   tag: JavaScript • Python • Leaflet • NASA Earth data
   description: Led a team that built a web app to help farmers compare crop rotations for their field using 40 years of NASA climate and satellite data.
   link: https://github.com/spaul571/sky2root
   linkLabel: Source
+  demo: https://spaul571.github.io/sky2root/
 
-- name: BankDocQA, RAG Chatbot for Bank Documents
+- name: BankDocQA
+  subtitle: RAG Chatbot for Bank Documents
+  image: img/projects/bankdocqa.webp
   tag: Python • LangChain • ChromaDB • Ollama • Tesseract OCR • Streamlit
   description: A RAG chatbot that answers questions from bank PDF documents and shows the page each answer comes from. Reads scanned PDFs with OCR, finds the right passages with keyword and vector search, and runs on a local LLM, so the documents stay on the computer.
   link: https://github.com/spaul571/BankDocQA
   linkLabel: Source
 
-- name: AI Analytics Agent, Ask Questions About Sales Data
+- name: AI Analytics Agent
+  subtitle: Ask Questions About Sales Data
+  image: img/projects/ai-analytics-agent.webp
   tag: Python • pandas • Plotly • scikit-learn • Streamlit • LM Studio (local LLM)
   description: Users ask questions about e-commerce sales data in plain English; a local LLM writes the pandas code, runs it in a safe sandbox and shows the answer as a chart. For multi-step questions, an AI agent picks tools step by step (data lookup, anomaly check, web search, charts); deployed on Streamlit Community Cloud.
   link: https://github.com/spaul571/ai-analytics-agent
   linkLabel: Source
 
-- name: Speaking Test AI, Offline Speaking Examiner
+- name: Speaking Test AI
+  subtitle: Offline Speaking Examiner
+  image: img/projects/speaking-test-ai.webp
   tag: JavaScript • Node.js • Whisper • LM Studio (local LLM)
   description: Records a student's spoken answers, turns speech into text with Whisper and gives an IELTS-style score with feedback using a local LLM. Runs fully offline, so no audio or text leaves the computer.
   link: https://github.com/spaul571/speaking-test-ai
   linkLabel: Source
+  demo: https://spaul571.github.io/speaking-test-ai/
 
-- name: Bangladesh Crime Viz, Crime Data Website
+- name: Bangladesh Crime Viz
+  subtitle: Crime Data Website
+  image: img/projects/bangladesh-crime-viz.webp
   tag: Python • pandas • statsmodels • Plotly
   description: Turned monthly Bangladesh Police crime reports (2019–2026, scanned PDFs) into a dataset using OCR, and built an interactive website with charts and trend forecasts.
-  link: https://spaul571.github.io/bangladesh-crime-viz/
-  linkLabel: Live Demo
+  link: https://github.com/spaul571/bangladesh-crime-viz
+  linkLabel: Source
+  demo: https://spaul571.github.io/bangladesh-crime-viz/
 
 - name: Transfer Learning for Medical Imaging
+  image: img/projects/transfer-learning-medical-imaging.webp
   tag: Python • PyTorch • Jupyter Notebook
   description: "Course team project: compared training from scratch with fine-tuning pretrained models (ResNet50, VGG16, MobileNetV2) to detect pneumonia in chest X-rays, and explained predictions with Grad-CAM, LIME and SHAP."
   link: https://github.com/spaul571/Transfer-Learning-for-Medical-Imaging
   linkLabel: Source
 
-- name: FruitSense, Fruit Detection App for Android
+- name: FruitSense
+  subtitle: Fruit Detection App for Android
+  image: img/projects/fruitsense.webp
   tag: Kotlin • YOLO11n • TensorFlow Lite
   description: An Android app that detects fruits in the live camera feed with a YOLO model running on the phone, without internet.
   link: https://github.com/spaul571/FruitSense
   linkLabel: Source
 
-- name: Dashboard Builder Skill, Agent Skill for Dashboards
+- name: Dashboard Builder Skill
+  subtitle: Agent Skill for Dashboards
+  image: img/projects/dashboard-builder-skill.webp
   tag: Python • Streamlit • Plotly • Agent Skills (SKILL.md)
   description: An agent skill that lets an AI agent turn a data file and a plain-language request into a Streamlit dashboard and a short data story. Works in Claude Code and LM Studio, and a wide range of AI tools and platforms.
   link: https://github.com/spaul571/dashboard-builder-skill
   linkLabel: Source
 
-- name: SmartFarmX
-  tag: IoT • Smart Agriculture • May–Aug 2025
-  description: IoT-based smart agriculture platform monitoring remote farm fields without internet using LoRa communication, with real-time sensor data visualization and a responsive web interface.
-  link: https://smart-farm-x-web.vercel.app/
-  linkLabel: Live Demo
+# ------------------------------------------------------------------
+# Older projects, not shown now (the CV leaves them out too).
+# Remove the "# " in front of an entry's lines to bring it back.
+# ------------------------------------------------------------------
 
-- name: IPTV Watching Website
-  tag: Web App
-  description: A clean, fast, responsive IPTV streaming interface for accessing live TV channels through M3U links.
-  link: https://iptv-nine-mu.vercel.app/
-  linkLabel: Live Demo
+# - name: SmartFarmX
+#   tag: IoT • Smart Agriculture • May–Aug 2025
+#   description: IoT-based smart agriculture platform monitoring remote farm fields without internet using LoRa communication, with real-time sensor data visualization and a responsive web interface.
+#   link: https://smart-farm-x-web.vercel.app/
+#   linkLabel: Live Demo
 
-- name: NeonTech, Demo Company Website
-  tag: Web / UI-UX
-  description: A professional demo website for a tech company highlighting services, portfolio, contact page, and modern UI/UX.
-  link: https://neon-tech-lemon.vercel.app/
-  linkLabel: Live Demo
+# - name: IPTV Watching Website
+#   tag: Web App
+#   description: A clean, fast, responsive IPTV streaming interface for accessing live TV channels through M3U links.
+#   link: https://iptv-nine-mu.vercel.app/
+#   linkLabel: Live Demo
 
-- name: BookBin
-  tag: UI/UX • Marketplace • 2022
-  description: An online book exchange and marketplace supporting buying, selling and exchanging books, built from wireframes and clickable prototypes focused on user-friendly navigation.
-  link: https://book-bin.vercel.app/
-  linkLabel: Live Demo
+# - name: NeonTech
+#   subtitle: Demo Company Website
+#   tag: Web / UI-UX
+#   description: A professional demo website for a tech company highlighting services, portfolio, contact page, and modern UI/UX.
+#   link: https://neon-tech-lemon.vercel.app/
+#   linkLabel: Live Demo
 
-- name: Personal Website (Hugo)
-  tag: Web • Static Site • 2026
-  description: This responsive personal website built with the Hugo static site generator and hosted on GitHub Pages.
-  link: https://github.com/spaul571/spaul571.github.io
-  linkLabel: Source
+# - name: BookBin
+#   tag: UI/UX • Marketplace • 2022
+#   description: An online book exchange and marketplace supporting buying, selling and exchanging books, built from wireframes and clickable prototypes focused on user-friendly navigation.
+#   link: https://book-bin.vercel.app/
+#   linkLabel: Live Demo
+
+# - name: Personal Website (Hugo)
+#   tag: Web • Static Site • 2026
+#   description: This responsive personal website built with the Hugo static site generator and hosted on GitHub Pages.
+#   link: https://github.com/spaul571/spaul571.github.io
+#   linkLabel: Source
