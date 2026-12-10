@@ -18,7 +18,7 @@ Every section reads from a YAML file in `data/`:
 | Name, role, research interests, social links | `hugo.toml` (the `[params]` block) |
 | Profile photo | replace `static/img/profile.png` |
 | CV PDF | replace `static/files/Shrikanta_Paul_CV.pdf` |
-| CV preview images | replace `static/img/resume-page-1.png` and `resume-page-2.png` (click either page on the site to read it full size) |
+| CV preview images | replace `static/img/resume-page-1.png`, `resume-page-2.png` and `resume-page-3.png`, one per CV page (click any page on the site to read it full size). Make them from the PDF with `pdftoppm -png -scale-to-x 1158 -scale-to-y 1638 static/files/Shrikanta_Paul_CV.pdf static/img/resume-page`. If the CV gains or loses a page, add or remove its `<img>` line in the CV section of `layouts/home.html` |
 
 Entries appear on the page in the same order as in the file. Put the newest entry at the top.
 

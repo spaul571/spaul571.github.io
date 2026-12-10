@@ -7,6 +7,27 @@
   doi: 10.1109/AISEI68628.2026.11572824
   link: https://ieeexplore.ieee.org/document/11572824
 
+- title: "Machine-Learning Attack Detection in Quantum Key Distribution: Observables versus Added Sensing"
+  year: 2026
+  type: Conference
+  authors: MD. Nurol Amin, <strong>Shrikanta Paul</strong>, Jayed Bin Kaiser, Kazi Hafijur Rahman Rifad and Sadman Sadik Khan
+  status: Accepted and Presented
+  venue: <em>2026 International Conference on Recent Progresses in Science, Engineering and Technology (ICRPSET 2026)</em>, University of Rajshahi, Bangladesh, December 2026.
+
+- title: "NEMA-Q: A Hyperbolic Quantum-Classical Graph Neural Network with Observable-Level Explainability"
+  year: 2026
+  type: Conference
+  authors: MD. Nurol Amin, <strong>Shrikanta Paul</strong>, Animesh Dey, Fardin Ahmed Alvi and Kazi Meherunnesa Eva
+  status: Accepted for Publication and Presentation · Springer Nature proceedings
+  venue: <em>5th International Conference on Emergent Quantum Technologies (ICEQT'26)</em>, 2026.
+
+- title: "Quantum Classifier Heads for Aerial PV Thermography: A Label-Budget Evaluation with Parameter-Matched Controls"
+  year: 2026
+  type: Conference
+  authors: <strong>Shrikanta Paul</strong>, Muhammad Saidur Rahman, Md. Sadekur Rahman, AKM Kamrul Islam and Masud Rana Rashel
+  status: Accepted for Poster Presentation
+  venue: <em>29th International Conference on Computer and Information Technology (IEEE ICCIT 2026)</em>, Cox's Bazar, Bangladesh, December 2026.
+
 - title: "YOLOv11-Based Detection of Vegetable Leaf Diseases: A Benchmark Study on a Unified Multi-Crop Dataset with Severe Class Imbalance"
   year: 2026
   type: Conference
