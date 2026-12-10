@@ -8,8 +8,7 @@
     </div>
     <div class="profile-head">
       <h1>{{ site.Params.name }}</h1>
-      <p class="profile-role">Researcher in Artificial Intelligence, Machine Learning &amp; Deep Learning</p>
-      <p class="profile-affil">M.Sc. Student &amp; Research Assistant<br />Department of Computer Science and Engineering<br />Daffodil International University, Dhaka, Bangladesh</p>
+      <p class="profile-role">{{ site.Params.role }}</p>
       <div class="profile-links">
         <a href="{{ site.Params.cvFile | relURL }}" download class="plink plink-primary"><i class="fas fa-file-arrow-down"></i> CV</a>
         <a href="{{ site.Params.social.github }}" target="_blank" rel="noopener" class="plink"><i class="fab fa-github"></i> GitHub</a>

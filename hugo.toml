@@ -7,7 +7,7 @@ disableKinds = ["taxonomy", "term", "rss"]
 
 [params]
   name = "Shrikanta Paul"
-  role = "AI / ML Researcher"
+  role = "AI & LLMs · Data Science & Visualization"
   tagline = "Passionate about Artificial Intelligence, Machine Learning and Deep Learning. I focus on simplifying complex technical concepts into practical, real-world solutions through hands-on research and experimentation."
   affiliation = "M.Sc. in CSE & Research Assistant · Daffodil International University"
   location = "Bijoypur, Cumilla Sadar South, Cumilla"
@@ -15,7 +15,7 @@ disableKinds = ["taxonomy", "term", "rss"]
   email = "shrikantapaul571@gmail.com"
   cvFile = "/files/Shrikanta_Paul_CV.pdf"
   interests = ["Machine Learning", "Deep Learning", "Natural Language Processing", "Computer Vision", "Explainable AI (XAI)", "Quantum Machine Learning"]
-  description = "Shrikanta Paul, AI and Machine Learning Researcher. M.Sc. CSE student exploring Artificial Intelligence, Machine Learning and Deep Learning."
+  description = "Shrikanta Paul, AI Engineer. LLMs, RAG and AI agents that are transparent, reliable and privacy-conscious, plus data science and visualization."
 
   [params.social]
     github = "https://github.com/spaul571"
