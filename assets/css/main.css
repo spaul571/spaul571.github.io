@@ -94,7 +94,9 @@ nav ul a:hover { color: var(--accent); text-decoration: none; }
 .plink-primary:hover { background: #094478; color: #fff; }
 .plink-primary:hover i { color: #fff; }
 
-.bio p { color: var(--text); margin-bottom: 14px; max-width: 74ch; }
+.bio p { color: var(--text); margin-bottom: 14px; }
+/* Justify only where lines are long enough; on phones it leaves wide gaps between words. */
+@media (min-width: 600px) { .bio p { text-align: justify; -webkit-hyphens: auto; hyphens: auto; } }
 .bio strong { color: var(--accent); font-weight: 600; }
 
 .minihead { font-size: 1.08rem; margin-bottom: 14px; }
