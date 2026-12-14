@@ -17,17 +17,17 @@
   linkLabel: Team page
   image: img/nasa-space-apps-2026-global-nominee.jpg
 
+- title: Token of Appreciation, CodeConomics 3.0
+  detail: Awarded for distinguished contribution, valuable guidance and dedicated support as an Organizer of "CodeConomics 3.0 – National Programming Challenge for Business & Non-IT Students", Department of Business Administration, Daffodil International University.
+  year: August 2026
+  image: img/codeconomics-3-certificate.jpg
+
 - title: Qiskit Global Summer School 2026, Quantum Excellence (IBM)
   detail: Advanced-level digital badge issued by IBM.
   year: August 2026
   link: https://www.credly.com/go/soDPN1PJ
   linkLabel: Verify badge
   image: img/qiskit-global-summer-school-2026.jpg
-
-- title: Token of Appreciation, CodeConomics 3.0
-  detail: Awarded for distinguished contribution, valuable guidance and dedicated support as an Organizer of "CodeConomics 3.0 – National Programming Challenge for Business & Non-IT Students", Department of Business Administration, Daffodil International University.
-  year: August 2026
-  image: img/codeconomics-3-certificate.jpg
 
 - title: Certificate of Appreciation, CodeConomics 2.0
   detail: Awarded for leadership as an Organizer in planning, coordinating and executing "CodeConomics 2.0 – Programming Challenge for Non-Programmers", Department of Business Administration, Daffodil International University.
@@ -52,5 +52,5 @@
 
 - title: Training Course, "Student Brigade on School Sanitation & Hygiene Education" (BRAC)
   detail: Gained practical experience in community health initiatives and leadership.
-  year: April 2016
+  year: April 2013
   image: img/brac-training-2016.jpg
